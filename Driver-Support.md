@@ -5,15 +5,17 @@ As of GRVK 0.5, the following Vulkan extensions are required on top of Vulkan 1.
 - `VK_KHR_dynamic_rendering`
 - `VK_KHR_swapchain`
 
+On Linux, `wine 6.21` or `Proton 6.21-GE` or newer are required. Mainline Proton doesn't currently support `VK_KHR_dynamic_rendering`.
+
 ### AMD Linux
 
-RADV is the main supported driver. Use `mesa` 23.0 or newer, or `mesa-git` 11/05/2021 or newer.
+RADV is the main supported driver. Use `mesa 22.0` or newer, or `mesa-git e914a67` (11/05/2021) or newer.
 
 AMDVLK might work but is untested, as my GPU is not supported anymore.
 
 ### AMD Windows
 
-Adrenalin 21.11.3 or newer is required. Untested.
+`Adrenalin 21.11.3` or newer is required. Untested.
 
 ### Intel
 
