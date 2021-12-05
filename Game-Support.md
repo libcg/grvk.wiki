@@ -30,6 +30,10 @@ Untested.
 
 Untested. Mantle support was removed in a recent game update.
 
+### Star Swarm Stress Test (2014)
+
+Runs as of GRVK 0.4.
+
 ### Thief (2014)
 
 Untested.
