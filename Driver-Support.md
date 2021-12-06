@@ -15,7 +15,7 @@ AMDVLK might work but is untested, as my GPU is not supported anymore.
 
 ### AMD Windows
 
-`Adrenalin 21.11.3` or newer is required. [BF4 works with minor glitches](https://github.com/libcg/grvk/issues/10#issuecomment-986456264).
+`Adrenalin 21.11.3` or newer is required. [BF4 works with minor glitches](https://github.com/libcg/grvk/issues/10#issuecomment-986449884).
 
 ### Intel
 
