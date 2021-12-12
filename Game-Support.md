@@ -1,5 +1,7 @@
 https://en.wikipedia.org/wiki/Category:Video_games_that_support_Mantle_(API)
 
+Current state as of GRVK 0.5:
+
 ### 3DMark API Overhead Test (<= v2.2.3509)
 
 Shows the loading screen.
