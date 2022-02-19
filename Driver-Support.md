@@ -5,7 +5,7 @@ As of GRVK 0.5, the following Vulkan extensions are required on top of Vulkan 1.
 - `VK_KHR_dynamic_rendering`
 - `VK_KHR_swapchain`
 
-On Linux, `wine 6.21` or `Proton 6.21-GE` or newer are required. Mainline Proton doesn't currently support `VK_KHR_dynamic_rendering`.
+On Linux, `wine 6.21` or `Proton 7.0` or newer are required.
 
 ### AMD Linux
 
