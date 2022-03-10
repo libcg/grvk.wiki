@@ -9,7 +9,7 @@ On Linux, `wine 6.21` or `Proton 7.0` or newer are required.
 
 ### AMD Linux
 
-RADV is the main supported driver. Use `mesa 22.0` or newer, or `mesa-git e914a67` (12/05/2021) or newer.
+RADV is the main supported driver. Use `mesa 22.0` or newer.
 
 AMDVLK might work but is untested, as my GPU is not supported anymore.
 
